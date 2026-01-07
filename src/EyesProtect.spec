@@ -1,11 +1,10 @@
 # -*- mode: python ; coding: utf-8 -*-
 
-
 a = Analysis(
-    ['auto_lock_gui.py'],
+    ['EyesProtect.py'],
     pathex=[],
     binaries=[],
-    datas=[],
+    datas=[('EyesProtect.ico', '.')],  # 将图标文件打包进去
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -22,7 +21,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='EyesProtcet',
+    name='EyesProtect',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -35,5 +34,6 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['favicon.ico'],
+    icon='EyesProtect.ico',  # exe 文件本身的图标
 )
+
