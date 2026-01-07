@@ -15,7 +15,7 @@ EyesProtect 是一款专为 Windows 设计的自动锁屏工具，旨在帮助�
 - **开机自启动选项**：复选框，用于设置开机自启动
 - **开始/停止按钮**：用于控制计时的开始和停止
 
-![EyesProtect软件界面](EyesProtect界面图.png)
+![EyesProtect软件界面](软件界面.png)
 
 ## 功能特性
 
